@@ -1,0 +1,15 @@
+Add Gift Sales Rule
+===============================
+
+## Create gift sales rule
+
+In Cart Price Rules (Marketing > Promotions > Cart Price Rules), create new rule.
+Parameter it like you want
+
+In _Actions_ tab
+* Select "to offer product" or "to offer product per price range"
+* Enter maximum number product offered
+* Enter price range (if "to offer product per price range" selected)
+* Define gift product list in "Select gift product"
+
+![To offer product]!(doc/static/to_offer_product_per_price_range.png)
