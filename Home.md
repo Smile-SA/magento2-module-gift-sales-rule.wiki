@@ -4,7 +4,7 @@
 
 * [Getting Started](GettingStarted)
 * [Add gift sales rule](AddGiftSalesRule)
-* [View gift product on cart](ViewGiftProductCart)
+* [Add gift product on cart](AddGiftProductCart)
 
 ## Developer's Guide
 
