@@ -1,6 +1,3 @@
-Add Gift Sales Rule
-===============================
-
 ## Create gift sales rule
 
 In Cart Price Rules (Marketing > Promotions > Cart Price Rules), create new rule.
