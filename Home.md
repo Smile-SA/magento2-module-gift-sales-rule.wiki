@@ -4,5 +4,5 @@
 
 * [Getting Started](GettingStarted)
 * [How to configure](HowToConfigure)
-* [Add gift sales rule](AddGiftSalesRule)
+* [Create gift sales rule](CreateGiftSalesRule)
 * [Add gift product on cart](AddGiftProductCart)
