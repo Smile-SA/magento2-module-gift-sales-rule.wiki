@@ -10,3 +10,8 @@ In _Actions_ tab
 * Define gift product list in "Select gift product"
 
 ![To offer product]!(doc/static/to_offer_product_per_price_range.png)
+
+In _Labels_ tab
+* Define rule title (display in cart page and gift product popin)
+
+![Labels]!(doc/static/labels.png)
