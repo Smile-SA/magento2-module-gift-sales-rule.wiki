@@ -7,7 +7,7 @@ In _Actions_ tab
 * Select "to offer product" or "to offer product per price range"
 * Enter maximum number product offered
 * Enter price range (if "to offer product per price range" selected)
-* Define gift product list in "Select gift product"
+* Define gift product list in "Select gift product" (only simple or configurable product)
 
 ![To offer product]!(doc/static/to_offer_product_per_price_range.png)
 
