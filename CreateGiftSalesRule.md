@@ -1,3 +1,5 @@
+# Create Gift Sales Rule
+
 In Cart Price Rules (Marketing > Promotions > Cart Price Rules), create new rule.
 Parameter it like you want
 
