@@ -9,9 +9,9 @@ In _Actions_ tab
 * Enter price range (if "to offer product per price range" selected)
 * Define gift product list in "Select gift product" (only simple or configurable product)
 
-![To offer product]!(doc/static/to_offer_product_per_price_range.png)
+![To offer product](https://github.com/Smile-SA/magento2-module-gift-sales-rule/blob/master/doc/static/to_offer_product_per_price_range.png)
 
 In _Labels_ tab
 * Define rule title (display in cart page and gift product popin)
 
-![Labels]!(doc/static/labels.png)
+![Labels](https://github.com/Smile-SA/magento2-module-gift-sales-rule/blob/master/doc/static/labels.png)
