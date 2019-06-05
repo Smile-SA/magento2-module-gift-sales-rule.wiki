@@ -5,7 +5,7 @@
 Into Magento2 folder, use [composer](https://getcomposer.org/) for install this module :
 
 ```
-composer install smile/module-gift-sales-rule
+composer require smile/module-gift-sales-rule
 ```
 
 Now, let’s finish the installation process:
